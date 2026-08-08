@@ -1,0 +1,11 @@
+country,region,psychiatrists_per_100k,treatment_gap_pct,mh_budget_pct_health,mental_health_act,population_millions,source
+Nigeria,West Africa,0.06,90,0.3,Yes (2021),225.0,WHO-AIMS / WHO Atlas 2024
+Ghana,West Africa,0.1,86,0.5,Yes (2012),33.0,WHO Atlas 2024
+South Africa,Southern Africa,0.28,75,5.0,Yes (2002),60.0,WHO Atlas 2024
+Kenya,East Africa,0.1,85,0.5,Yes (2022),55.0,WHO Atlas 2024
+Ethiopia,East Africa,0.05,92,0.25,No,126.0,WHO Atlas 2024 / PMC 2023
+Egypt,North Africa,0.9,60,3.5,Yes (2009),105.0,WHO Atlas 2024
+Senegal,West Africa,0.07,89,0.4,No,17.0,WHO Atlas 2024
+Rwanda,East Africa,0.06,88,1.0,Yes (2011),14.0,WHO Atlas 2024
+Africa Average,All Africa,0.14,87,0.5,Mixed,,Health Pulse 2026 / WHO Atlas 2024
+Global Average,Global,1.7,55,2.8,Mixed,,WHO Atlas 2024

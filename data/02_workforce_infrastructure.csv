@@ -1,0 +1,9 @@
+category,count_total,per_100k_population,who_recommended_per_100k,gap_pct,source
+Psychiatrists,130,0.06,1.0,94.0,WHO-AIMS Nigeria
+Psychiatric Nurses,1200,0.56,10.0,94.4,WHO-AIMS Nigeria
+Psychologists,100,0.05,1.0,95.0,WHO-AIMS Nigeria
+Social Workers,80,0.04,1.0,96.0,WHO-AIMS Nigeria
+Psychiatric Hospitals,8,0.004,0.05,92.0,WHO-AIMS Nigeria
+Psychiatric Beds,3000,1.4,10.0,86.0,WHO-AIMS Nigeria / Eket Study 2016
+Outpatient Facilities,35,0.016,0.1,84.0,WHO-AIMS Nigeria
+Community MH Centres,5,0.002,0.05,96.0,WHO-AIMS Nigeria

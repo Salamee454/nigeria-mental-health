@@ -1,0 +1,10 @@
+condition,estimated_cases_millions,pct_of_mh_cases,years_lived_disability_thousands,treatment_seeking_pct,source
+Depression,7.0,17.5,1820,8.0,WHO-AIMS / TC Health 2024
+Anxiety Disorders,6.5,16.3,1560,6.0,WHO-AIMS / TC Health 2024
+Substance Use Disorders,5.5,13.8,1320,5.0,WHO-AIMS / ScienceDirect 2021
+Schizophrenia/Psychosis,3.0,7.5,980,12.0,WHO-AIMS
+Bipolar Disorder,2.5,6.3,740,9.0,WHO-AIMS
+PTSD,2.0,5.0,620,4.0,Lagos State Survey 2018
+Intellectual Disabilities,4.0,10.0,1100,15.0,WHO-AIMS Nigeria
+Epilepsy (neurological),4.5,11.3,1240,18.0,WHO-AIMS Nigeria
+Other MH Conditions,5.0,12.5,1380,7.0,WHO-AIMS Nigeria
